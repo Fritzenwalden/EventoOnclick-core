@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #d3d3d3;
+  padding: 10px 40px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav h1 {
+  font-family: Arial, sans-serif;
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #222;
+  margin: 0;
+}
+
+.barra-busqueda {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-width: 800px;
+  margin: 0 20px;
+}
+
+.barra-busqueda input[type="text"] {
+  width: 100%;
+  padding: 6px 10px;
+}
+
+.btnLogout {
+  background-color: #0078ff;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  font-size: 0.9em; 
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5px;
+  padding: 20px;
+  background-color: #f8f8f8;
+}
+
+.section-left-top, .under-tarjeta {
+  width: 40%;
+}
+
+.section-right-top {
+  width: 40%;
+
+}
+
+.sidebar {
+    background-color: #e0e0e0;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.section-right-top{
+    gap: 2rem;
+    flex: 2;
+}
+
+.sidebar tarjeta{
+  align-items: center;
+}
+
+.bottom-tarjeta {
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.bottom-tarjeta h1 {
+  font-size: 1.3em;
+  margin-bottom: 5px;
+}
+
+.bottom-tarjeta p {
+  font-size: 0.95em;
+  color: #333;
+}
+
+.btnlike1 {
+  background-color: #ffb703;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 3px;
+}
+
+.btnlike2 {
+  background-color: #ff6803;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 3px;
+}
+
+.btndefinition {
+  background-color: #06d6a0;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 4px;
+}
+
+.btnlike1:hover {
+  background-color: #ff6004e3;
+}
+
+.btnlike2:hover {
+  background-color: #ffaf03;
+}
+
+.btndefinition:hover {
+  background-color: #1fc296;
+}
+
+.btnLogout:hover {
+  background-color: #4fa0fc;
+}

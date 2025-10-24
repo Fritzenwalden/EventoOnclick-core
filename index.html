@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento Click</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <nav>
+        <h1>Petlopedia</h1>
+        <form class="barra-busqueda">
+            <input type="text" placeholder="Buscar Mascota" required>
+        </form>
+        <!-- <button class="btnLogout">Iniciar Sesión</button> -->
+         <button id="btn-logout" class="btnLogout">Iniciar Sesión</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="main-content">
+            <section class="section-left-top">
+                <div class="bottom-tarjeta">
+                    <h1>Gato Atigrado</h1>
+                    <i>Sustantivo</i>
+                    <p>Plural Gatos Atigrados<br>
+                     Un gato con un pelaje distintivo que presenta rayas, puntos o patrones en remolino, usualmente con una marca en forma de "M" en su frente
+                    </p>
+                     <!-- <button class="btnlike1">Me Gusta</button> -->
+                    <button class="btnlike1" id="btn-like-1">Me Gusta ❤️</button>
+                    <p id="contador-1">0 Me gusta</p>
+
+                </div>
+            </section>
+            <section class="under-tarjeta">
+            <div class="bottom-tarjeta">
+                    <h1>Golden Retriever</h1>
+                    <i>Sustantivo</i>
+                    <p>Plural Golden Retrievers<br>
+                     Una raza de perro amistosa, inteligente y devota conocida por su pelaje dorado y su habilidad para recuperar objetos sin dañarlos
+                    </p>
+                    <!-- <button class="btnlike2">Me Gusta</button> -->
+                    <button class="btnlike2" id="btn-like-2">Me Gusta ❤️</button>
+                    <p id="contador-2">0 Me gusta</p>
+            </div>
+        </section>
+        </div>
+        <section  class="section-right-top">
+        <aside class="sidebar">
+            <div class="tarjeta">
+                <h2>Petlopedia está definida por TI</h2>
+                <button id="btn-agregar" class="btndefinition">Agregar Definición</button>
+            </div>
+        </aside>
+        </section>
+    </main>
+    <script src="funcion.js"></script>
+</body>
+</html>
